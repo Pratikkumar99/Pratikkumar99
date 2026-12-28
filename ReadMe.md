@@ -65,7 +65,7 @@ I love transforming ideas into practical products by combining web development w
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
 
-### 🚀 Featured Projects
+### Featured Projects
 
 #### DormAce — Hostel Marketplace
 A full-stack marketplace designed for college students to buy, sell, and discover products and services within their hostel and college communities.
@@ -98,10 +98,6 @@ An AI-powered web platform for generating customized videos from text prompts.
 - Integrated AI video generation APIs
 - Implemented authentication, backend API handling, and payment integration
 - Built serverless backend functions and deployed application services
-
-### GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Pratikkumar99&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
 
 ### Connect With Me
 

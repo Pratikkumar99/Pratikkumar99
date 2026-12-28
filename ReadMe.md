@@ -64,7 +64,6 @@ I love transforming ideas into practical products by combining web development w
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 ### 🚀 Featured Projects
 
@@ -99,14 +98,6 @@ An AI-powered web platform for generating customized videos from text prompts.
 - Integrated AI video generation APIs
 - Implemented authentication, backend API handling, and payment integration
 - Built serverless backend functions and deployed application services
-
-### GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pratikkumar99&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=Pratikkumar99&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Pratikkumar99&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
 ### GitHub Trophies
 
